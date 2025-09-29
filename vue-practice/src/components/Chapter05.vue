@@ -1,0 +1,24 @@
+<script setup lang="ts">
+import { ref } from 'vue';
+
+
+
+const awesome = ref(false);
+const type = ref('active');
+
+const toggle = () => {
+  awesome.value = !awesome.value;
+}
+
+</script>
+
+<template>
+  <button type="button" @click="toggle">토글 버튼</button>
+  <h1 v-if="awesome">Programmers 친구들은 너무 대단해!</h1>
+  <h1 v-else>너무 멋진 친구들이야</h1>
+
+</template>
+
+<style scoped>
+
+</style>
